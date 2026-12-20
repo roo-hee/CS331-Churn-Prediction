@@ -1,1 +1,1 @@
-# 1-month-js-project
+#CS331-Churn-Prediction
